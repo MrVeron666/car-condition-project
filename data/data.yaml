@@ -1,7 +1,10 @@
-train: ../data/train/images
-val: ../data/valid/images
-test: ../data/test/images
+# Датасет в формате YOLO (сегментация: полигоны).
+# Пути относительно папки data/. Скрипты в src/ подставляют абсолютный путь сами.
+train: train/images
+val: valid/images
+test: test/images
 
-nc: 3
-names: ['dent', 'dirt', 'scratch']
-
+names:
+  0: dent
+  1: dirt
+  2: scratch
