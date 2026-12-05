@@ -10,6 +10,19 @@
 4. Демо:  
    `streamlit run app/app_streamlit.py`
 
+## Детекция повреждений (YOLOv5)
+
+В `data/` лежит размеченный датасет в формате YOLO: 194 фото для обучения, 20 для валидации и 20 для теста, классы `dent`, `dirt`, `scratch` (вмятина, грязь, царапина). Описание — в `data/data.yaml`.
+
+YOLOv5 в репозиторий не входит, его нужно склонировать в корень проекта (пути в `data.yaml` рассчитаны на это):
+
+```bash
+git clone https://github.com/ultralytics/yolov5
+cd yolov5
+pip install -r requirements.txt
+python train.py --data ../data/data.yaml --weights yolov5s.pt --img 640 --epochs 50
+```
+
 ## Лицензии
 Используйте только разрешённые датасеты и замазывайте номера.
 
