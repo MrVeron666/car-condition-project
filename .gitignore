@@ -1,7 +1,16 @@
 __pycache__/
 *.pyc
-*.pth
-/tmp.jpg
-models/
+.pytest_cache/
+venv/
+.venv/
 *.log
 .env
+
+# результаты обучения и оценки
+runs/
+*.cache
+
+# стартовые веса, которые Ultralytics скачивает сам
+/yolo*.pt
+
+# обученная модель хранится в weights/ и коммитится
